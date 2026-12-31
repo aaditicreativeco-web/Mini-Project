@@ -24,10 +24,6 @@ How the Assistant Works
 
 It looks for keywords in your message and returns a prewritten reply. It does not use an AI model.
 
-Known Limitations
-The booking form and chat room do not save or send data to any server.
-Keyword matching also matches parts of words.
-Typed messages are inserted as HTML, which is unsafe.
 The layout uses outdated HTML tags and is not designed for small screens.
 Future Improvements
 Add a backend for bookings and chat.
