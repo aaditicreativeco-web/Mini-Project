@@ -23,9 +23,3 @@ No installation is needed.
 How the Assistant Works
 
 It looks for keywords in your message and returns a prewritten reply. It does not use an AI model.
-
-The layout uses outdated HTML tags and is not designed for small screens.
-Future Improvements
-Add a backend for bookings and chat.
-Match whole words and display typed text safely.
-Move styling to CSS and make the page responsive.
