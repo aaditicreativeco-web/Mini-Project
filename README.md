@@ -1,25 +1,23 @@
-OpenMentor
+# OpenMentor - Public Mentorship Platform
 
-A single-page mentorship website for students, job seekers and aspiring engineers, built with HTML and a little JavaScript.
+A single-page static website for connecting students with mentors in coding, careers and higher studies.
 
-Features
-Header, navigation bar and introduction section
-Three mentorship areas: Software & Coding, Career & Placement, Higher Studies
-Table of eight mentors with role, expertise, availability and contact
-Session booking form (front end only)
-Keyword-based "Mentor AI Assistant" that suggests mentors
-Public student chat room (layout only)
-Technologies
-Technology	Purpose
-HTML	Structure, forms, tables and styling through HTML attributes
-Inline CSS	Fixed position of the assistant and scrolling of its chat area
-JavaScript	Assistant replies
-How to Run
-Save the page as index.html.
-Open it in a web browser.
+## Features
+- Header, navigation links and hero section
+- Three mentorship categories
+- Table of top mentors with expertise, availability and contact
+- Session booking form (front end only)
+- Rule-based "Mentor AI Assistant" chat widget (JavaScript keyword matching)
+- Public student chat room (visual layout only)
 
-No installation is needed.
+## Technologies
+HTML (table-based layout), inline styles, JavaScript. No libraries or server.
 
-How the Assistant Works
+## How to run
+Open `Miniproject.html` in any modern web browser.
 
-It looks for keywords in your message and returns a prewritten reply. It does not use an AI model.
+## Chatbot keywords
+Try: coding, DSA, resume, web, higher studies, Japan, abroad, hello.
+
+## Note
+The page lists names and phone numbers. Get each person's permission before publishing it publicly.
